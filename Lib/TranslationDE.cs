@@ -1754,7 +1754,8 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Barcode Cipher
         [typeof(SBarcodeCipher)] = new()
         {
-            NeedsTranslation = true,
+            ModuleName = "Barcode-Geheimschrift",
+            Gender = Gender.Feminine,
             ManualQuestions = new()
             {
                 ["What was the screen number?"] = "Welche Zahl war auf dem Display?",
@@ -1771,7 +1772,7 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: What was the edgework represented by the {1} barcode in {0}?
                     // Example: What was the edgework represented by the first barcode in Barcode Cipher?
-                    Question = "Was wurde bei {0} vom {1}en Barcode wiedergegeben?",
+                    Question = "Welche Peripherie-Info wurde bei {0} vom {1}en Barcode erfragt?",
                     Answers = new()
                     {
                         ["SERIAL NUMBER"] = "SERIAL NUMBER",
@@ -6429,12 +6430,11 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // ƎNA Cipher
         [typeof(SEnaCipher)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "ƎNA-Geheimschrift",
             Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What were the keywords, the transposition key and the encrypted word?"] = "What were the keywords, the transposition key and the encrypted word?",
+                ["What were the keywords, the transposition key and the encrypted word?"] = "Was waren die Schlüsselworter, der Umstellungsschlüssel und das verschlüsselte Wort?",
             },
             Questions = new()
             {
@@ -8194,19 +8194,18 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Girlfriend
         [typeof(SGirlfriend)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "Freundin",
             Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["Which song clip played?"] = "Which song clip played?",
+                ["Which song clip played?"] = "Welcher Songclip war zu hören?",
             },
             Questions = new()
             {
                 [SGirlfriend.Song] = new()
                 {
                     // English: Which song clip played in {0}?
-                    Question = "Which song clip played in {0}?",
+                    Question = "Welcher Songclip war bei {0} zu hören?",
                 },
             },
         },
@@ -13153,12 +13152,12 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Not Colored Switches
         [typeof(SNotColoredSwitches)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "Gefärbte Schalter Mal Anders",
+            ModuleNameDative = "Gefärbten Schaltern Mal Anders",
             Gender = Gender.Plural,
             ManualQuestions = new()
             {
-                ["What letters were displayed when flipping the switches up?"] = "What letters were displayed when flipping the switches up?",
+                ["What letters were displayed when flipping the switches up?"] = "Welche Buchstaben erschienen nach dem Hochschalten der Schalter?",
             },
             Questions = new()
             {
@@ -13166,7 +13165,7 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: What letter was displayed when the {1} switch was flipped up in {0}?
                     // Example: What letter was displayed when the first switch was flipped up in Not Colored Switches?
-                    Question = "What letter was displayed when the {1} switch was flipped up in {0}?",
+                    Question = "Welcher Buchstabe erschien bei {0} nach dem Hochschalten des {1}en Schalters?",
                 },
             },
         },
@@ -17360,18 +17359,18 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Sign Language
         [typeof(SSignLanguage)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "Zeichensprache",
+            Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What letters were displayed?"] = "What letters were displayed?",
+                ["What letters were displayed?"] = "Welche Buchstaben waren auf dem Display?",
             },
             Questions = new()
             {
                 [SSignLanguage.Letters] = new()
                 {
                     // English: Which letter was displayed in {0}?
-                    Question = "Which letter was displayed in {0}?",
+                    Question = "Welcher Buchstabe war bei {0} auf dem Display?",
                 },
             },
         },
