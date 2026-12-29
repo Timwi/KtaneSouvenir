@@ -8132,6 +8132,55 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             },
         },
 
+        // Genre Recreation
+        [typeof(SGenreRecreation)] = new()
+        {
+            NeedsTranslation = true,
+            ManualQuestions = new()
+            {
+                ["What were the prefix, adjective and style?"] = "What were the prefix, adjective and style?",
+            },
+            Questions = new()
+            {
+                [SGenreRecreation.QPrefix] = new()
+                {
+                    // English: What was the prefix in {0}?
+                    Question = "What was the prefix in {0}?",
+                },
+                [SGenreRecreation.QAdjective] = new()
+                {
+                    // English: What was the adjective in {0}?
+                    Question = "What was the adjective in {0}?",
+                },
+                [SGenreRecreation.QStyle] = new()
+                {
+                    // English: What was the style in {0}?
+                    Question = "What was the style in {0}?",
+                },
+            },
+            Discriminators = new()
+            {
+                [SGenreRecreation.DPrefix] = new()
+                {
+                    // English: the Genre Recreation whose prefix was {0}
+                    // Example: the Genre Recreation whose prefix was Cyber
+                    Discriminator = "the Genre Recreation whose prefix was {0}",
+                },
+                [SGenreRecreation.DAdjective] = new()
+                {
+                    // English: the Genre Recreation whose adjective was {0}
+                    // Example: the Genre Recreation whose adjective was Electro
+                    Discriminator = "the Genre Recreation whose prefix was {0}",
+                },
+                [SGenreRecreation.DStyle] = new()
+                {
+                    // English: the Genre Recreation whose style was {0}
+                    // Example: the Genre Recreation whose style was Bass
+                    Discriminator = "the Genre Recreation whose prefix was {0}",
+                },
+            },
+        },
+
         // Geometry Dash
         [typeof(SGeometryDash)] = new()
         {

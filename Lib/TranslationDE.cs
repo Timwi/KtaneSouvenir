@@ -8127,6 +8127,56 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             },
         },
 
+        // Genre Recreation
+        [typeof(SGenreRecreation)] = new()
+        {
+            ModuleName = "Genre-Nachbildung",
+            Gender = Gender.Feminine,
+            ManualQuestions = new()
+            {
+                ["What were the prefix, adjective and style?"] = "Wie lauteten das Präfix, das Adjektiv und der Stil?",
+            },
+            Questions = new()
+            {
+                [SGenreRecreation.QPrefix] = new()
+                {
+                    // English: What was the prefix in {0}?
+                    Question = "Was war bei {0} das Präfix?",
+                },
+                [SGenreRecreation.QAdjective] = new()
+                {
+                    // English: What was the adjective in {0}?
+                    Question = "Was war bei {0} das Adjektiv?",
+                },
+                [SGenreRecreation.QStyle] = new()
+                {
+                    // English: What was the style in {0}?
+                    Question = "Was war bei {0} der Stil?",
+                },
+            },
+            Discriminators = new()
+            {
+                [SGenreRecreation.DPrefix] = new()
+                {
+                    // English: the Genre Recreation whose prefix was {0}
+                    // Example: the Genre Recreation whose prefix was Cyber
+                    Discriminator = "der Genre-Nachbildung, deren Präfix {0} war,",
+                },
+                [SGenreRecreation.DAdjective] = new()
+                {
+                    // English: the Genre Recreation whose adjective was {0}
+                    // Example: the Genre Recreation whose adjective was Electro
+                    Discriminator = "der Genre-Nachbildung, deren Adjektiv {0} war,",
+                },
+                [SGenreRecreation.DStyle] = new()
+                {
+                    // English: the Genre Recreation whose style was {0}
+                    // Example: the Genre Recreation whose style was Bass
+                    Discriminator = "der Genre-Nachbildung, deren Stil {0} war,",
+                },
+            },
+        },
+
         // Geometry Dash
         [typeof(SGeometryDash)] = new()
         {
